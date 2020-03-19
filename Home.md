@@ -2,3 +2,5 @@ Welcome to the jperf-updated wiki! As I'm still trying to figure out how this pr
 
 Plans for the app:
 ![](https://i.imgur.com/L1POia0.jpg)
+
+If you're using Eclipse to edit the code, install the Swing Designer plugin from the marketplace. Now, when you right click a file and `Open With` you'll get an option for the WindowBuilder Editor that gives you an extra Design tab at the bottom to preview your changes.
