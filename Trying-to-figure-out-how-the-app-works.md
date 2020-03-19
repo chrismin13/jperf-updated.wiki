@@ -6,3 +6,16 @@ First off, the app will try to get the version of iperf. If it can't run the app
 
 Next up is UI. It'll set the Locale to English and try to set the Swing Look & Feel to the default System Look and Feel if it detects you're on a Windows machine. Given the age of SwingX, this looks quite outdated, almost XP like, but it's probably better than the default "Metal" look of Java apps. However, it doesn't do that for other platforms. (Check issue #2) Lastly, it creates a frame which is the window, centers it on the screen and makes it visible.
 
+## ui.JPerfUI
+
+This class has all the code for the JPerf UI of the frame that was created above. During initialization, it sets up and restores the values from the config of the menu and its options, the toolbar which is the 5 buttons in their buttonContainer (Run, Stop) and slrContainer (Save, Load, Restore Defaults), the Scroll Pane which are the properties on the left and the Center Panel which is a Split Pane and has the graph panel and console output panel. Afterwards, the chart panel starts and a couple more options, like size, visibility and focus are set.
+
+## ui.chart
+
+Everything in this package is about the ChartPanel that is rendered in the Split Pane.
+###AbstractChartPanel
+An abstract JPanel type of class with some extra methods for the JPanel object.
+###IPerfChartPanel
+The chart panel we actually see. It extends AbstractChartPanel. It contains all the info about the graph, size, time, colors, proportions. Each line's data is stored inside a SeriesData object, which is a private class and contains info for the location using the Swing object XYSeries, the color and other values, like jitter and bandwidth.
+
+I'll take a look at this class more later.
