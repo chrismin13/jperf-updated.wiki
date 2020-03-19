@@ -13,11 +13,11 @@ This class has all the code for the JPerf UI of the frame that was created above
 ## ui.chart
 
 Everything in this package is about the ChartPanel that is rendered in the Split Pane.
-###AbstractChartPanel
-
+### AbstractChartPanel
 An abstract JPanel type of class with some extra methods for the JPanel object.
-###IPerfChartPanel
-
+### IPerfChartPanel
 The chart panel we actually see. It extends AbstractChartPanel. It contains all the info about the graph, size, time, colors, proportions. Each line's data is stored inside a SeriesData object, which is a private class and contains info for the location using the Swing object XYSeries, the color and other values, like jitter and bandwidth.
 
 I'll take a look at this class more later.
+### SeriesColorGenerator
+Wheeee colors! More specifically, the colors you can have are Green, Red, Yellow, Blue, Gray, Magenta, White and Orange in that particular order. There's also a method to get the nextColor and to reset. This all uses the java.awt.Color class, so there's also a few more if I want to expand it in the future, but for now 8 colors should be enough...
