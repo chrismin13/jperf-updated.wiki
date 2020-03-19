@@ -14,8 +14,10 @@ This class has all the code for the JPerf UI of the frame that was created above
 
 Everything in this package is about the ChartPanel that is rendered in the Split Pane.
 ###AbstractChartPanel
+
 An abstract JPanel type of class with some extra methods for the JPanel object.
 ###IPerfChartPanel
+
 The chart panel we actually see. It extends AbstractChartPanel. It contains all the info about the graph, size, time, colors, proportions. Each line's data is stored inside a SeriesData object, which is a private class and contains info for the location using the Swing object XYSeries, the color and other values, like jitter and bandwidth.
 
 I'll take a look at this class more later.
